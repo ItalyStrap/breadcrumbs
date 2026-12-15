@@ -1,8 +1,10 @@
+# Bone
+bone.*
+
+# Project
 /vendor/
 /_others/
-
 _local_url.md
-
 *.local
 codeception.yml
 *.lock
