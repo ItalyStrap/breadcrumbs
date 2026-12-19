@@ -1,13 +1,29 @@
 # ItalyStrap Breadcrumbs
 
-[![License](https://poser.pugx.org/italystrap/breadcrumbs/license)](https://packagist.org/packages/italystrap/breadcrumbs)
 [![Latest Stable Version](https://poser.pugx.org/italystrap/breadcrumbs/v/stable)](https://packagist.org/packages/italystrap/breadcrumbs)
+[![Total Downloads](https://img.shields.io/packagist/dt/italystrap/breadcrumbs.svg)](https://packagist.org/packages/italystrap/breadcrumbs)
+[![Latest Unstable Version](https://img.shields.io/packagist/vpre/italystrap/breadcrumbs.svg)](https://packagist.org/packages/italystrap/breadcrumbs)
+![PHP from Packagist](https://img.shields.io/packagist/php-v/italystrap/breadcrumbs)
+[![License](https://poser.pugx.org/italystrap/breadcrumbs/license)](https://packagist.org/packages/italystrap/breadcrumbs)
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/cbff6ec547ff42e8ae0ca3d0195612d1)](https://www.codacy.com/app/overclokk/breadcrumbs?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=ItalyStrap/breadcrumbs&amp;utm_campaign=Badge_Grade)
 [![Build Status](https://travis-ci.org/ItalyStrap/breadcrumbs.svg?branch=master)](https://travis-ci.org/ItalyStrap/breadcrumbs)
 
 Breadcrumbs Class API for WordPress
 
 This package create an HTML or Json Breadcrumbs elements to display on your WordPress site
+
+## Table Of Contents
+
+* [Installation](#installation)
+* [Usage](#usage)
+* [Options](#options)
+* [Advanced usage](#advanced-usage)
+* [Filters](#filters)
+* [Other Example](#other-example)
+* [array_insert()](#array_insert)
+* [Notes](#notes)
+* [Author](#author)
+* [License](#license)
 
 ## Installation
 
@@ -324,3 +340,9 @@ add_filter( 'ItalyStrap\Breadcrumbs\Container\Items', 'modify_breadcrumbs_list' 
 
 **Enea Overclokk**
 *  [https://italystrap.com/](https://italystrap.com/)
+
+## License
+
+Copyright (c) Enea Overclokk
+
+This code is licensed under the [MIT](LICENSE).

@@ -1,7 +1,10 @@
 {
     "name": "italystrap/breadcrumbs",
     "description": "ItalyStrap Breadcrumbs Class",
-    "keywords": ["WordPress", "breadcrumbs"],
+    "keywords": [
+        "WordPress",
+        "breadcrumbs"
+    ],
     "type": "library",
     "license": "MIT",
     "authors": [
@@ -12,9 +15,10 @@
             "role": "Developer"
         }
     ],
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "require": {
-        "php" : ">=7.2",
+        "php": ">=7.2",
         "italystrap/helpers": "^1.0",
         "italystrap/config": "^2.6"
     },
@@ -73,8 +77,8 @@
             "vendor\\bin\\codecept clean"
         ]
     },
-    "support"    : {
-        "issues": "https://github.com/ItalyStrap/breacrumbs/issues",
-        "source": "https://github.com/ItalyStrap/breacrumbs"
+    "support": {
+        "issues": "https://github.com/ItalyStrap/breadcrumbs/issues",
+        "source": "https://github.com/ItalyStrap/breadcrumbs"
     }
 }
